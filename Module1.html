@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        .container { max-width: 900px; margin: auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #ecf0f1; }
+    </style>
+</head>
+<body>
+<!--IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII-->
+<h1>Bài 1</h1>
+<h2>Tính trung bình cộng số lẻ ở vị trí chẵn</h2>
+<p>Nhập mảng các số nguyên :</p>
+<input type="text" id="arrayInput" placeholder="Ví dụ: 1,2,3,4,6,7">
+<button onclick="calculate()">Xử lý</button>
+<div id="result"></div>
+<!--IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII-->
+<h1>Bài 3</h1>
+<div class="container">
+    <h2>Quản lý Thư viện Sách</h2>
+
+    <!-- Form thêm sách mới -->
+    <div class="form-group">
+        <input type="text" id="maSo" placeholder="Mã số (1-5xxxx)">
+        <input type="text" id="tenSach" placeholder="Tên sách">
+        <input type="number" id="namXB" placeholder="Năm XB (4 số)">
+        <input type="number" id="soLuong" placeholder="Số lượng">
+        <button class="btn-add" onclick="xuLyThemSachMoi()">Thêm Sách</button>
+    </div>
+    <!-- Bảng hiển thị danh sách -->
+    <table>
+        <thead>
+        <tr>
+            <th>Mã Số</th>
+            <th>Tên Sách</th>
+            <th>Năm XB</th>
+            <th>Số Quyển</th>
+            <th>Tình Trạng</th>
+            <th>Thao Tác</th>
+        </tr>
+        </thead>
+        <tbody id="danhSachSach">
+        <!-- Dữ liệu sẽ tự động đổ vào đây -->
+        </tbody>
+    </table>
+</div>
+
+
+<script src="Module1.js"></script>
+</body>
+</html>
